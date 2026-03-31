@@ -1,0 +1,20 @@
+{
+  "infrastructures": [
+    {
+      "id": "5",
+      "name": "платформа центральная",
+      "type": "платформа",
+      "location": "135 км пути",
+      "status": "исправен",
+      "lastCheck": "2026-03-28"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@railway.com",
+      "password": "admin123"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

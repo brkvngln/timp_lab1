@@ -1,0 +1,193 @@
+/* глобальные стили */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 100%);
+  color: #333;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* утилиты */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* кнопки */
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.btn-blue {
+  background: #e0e7ff;
+  color: #4c1d95;
+  border: 2px solid #c7d2fe;
+}
+
+.btn-purple {
+  background: #f3e8ff;
+  color: #5b21b6;
+  border: 2px solid #ede9fe;
+}
+
+.btn-red {
+  background: #fee2e2;
+  color: #7f1d1d;
+  border: 2px solid #fecaca;
+}
+
+.btn-blue:hover {
+  background: #c7d2fe;
+  transform: translateY(-2px);
+}
+
+.btn-purple:hover {
+  background: #ede9fe;
+  transform: translateY(-2px);
+}
+
+.btn-red:hover {
+  background: #fecaca;
+  transform: translateY(-2px);
+}
+
+/* форма */
+.form-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input,
+select,
+textarea {
+  padding: 0.8rem;
+  border: 2px solid #c7d2fe;
+  border-radius: 8px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #a78bfa;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.1);
+}
+
+.btn-save {
+  background: #a78bfa;
+  color: #3f0f63;
+  padding: 1rem;
+  border: 2px solid #c4b5fd;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.2s;
+}
+
+.btn-save:hover {
+  background: #9370db;
+  transform: translateY(-2px);
+}
+
+/* таблица */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.1);
+}
+
+thead {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 100%);
+  color: #4c1d95;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #f3e8ff;
+}
+
+tbody tr:hover {
+  background: #f9f5ff;
+}
+
+/* навигация */
+nav {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 100%);
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.1);
+  margin-bottom: 2rem;
+}
+
+/* карточка */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.1);
+  border-left: 4px solid #a78bfa;
+}
+
+/* ошибка */
+.error {
+  background: #fee2e2;
+  color: #7f1d1d;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  border: 2px solid #fecaca;
+}
+
+/* успех */
+.success {
+  background: #dbeafe;
+  color: #0c4a6e;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  border: 2px solid #93c5fd;
+}
+
